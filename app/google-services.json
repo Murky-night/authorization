@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264855767521",
+    "project_id": "login-register-firebase-8d600",
+    "storage_bucket": "login-register-firebase-8d600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264855767521:android:61f57432de3837044eeaa0",
+        "android_client_info": {
+          "package_name": "com.example.authorization"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL-gjddmQTF9jU5xkrr6H8RzWOFLJPll4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
